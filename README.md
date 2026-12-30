@@ -11,6 +11,12 @@ A DeepSeek Harness plugin guard that scans plugins against [SafeSkill](https://s
 - **完整面板**（设置 → 安全检测）：API Key 管理、已装插件列表 + 单个/一键检测、白名单、检测历史
 - **持久化**：白名单、缓存、检测历史跨重启保留
 
+## 要求
+
+- DeepSeek Harness `^0.4.0-rc.1`（即 0.4.0-rc.1 及以上 0.4.x 版本）
+
+Requires DeepSeek Harness `^0.4.0-rc.1` (0.4.x).
+
 ## 安装
 
 在 DeepSeek Harness 的「插件」页面点「添加插件」，输入 `safeskill-guard` 安装；或命令行：
