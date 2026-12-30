@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SafeSkill 插件安全守门人",
+    "description": "安装插件时联动 SafeSkill 做安全检测：恶意拦截、可疑告警，并提供手动扫描工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

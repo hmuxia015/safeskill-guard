@@ -1,0 +1,5 @@
+- insert:
+    - id: safeskill-guard
+      name: 'safeskill-guard'
+      config:
+        apiKey: ''

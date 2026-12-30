@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SafeSkill plugin guard",
+    "description": "Scans DSH plugins with SafeSkill on install: blocks malicious plugins, warns on suspicious ones, and adds a manual scan tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
