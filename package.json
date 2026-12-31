@@ -1,6 +1,6 @@
 {
   "name": "safeskill-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness plugin guard: scans plugins against SafeSkill on install, blocks malicious, warns on suspicious, and reports every verdict.",
   "repository": {
     "type": "git",
@@ -30,5 +30,5 @@
       "inject": ["@deepseek-ai/dsh-client-ui-settings"]
     }
   },
-  "files": ["index.js", "client.js", "cordis.patch.yml", "lib", "locale", "docs", "icon.svg", "LICENSE", "README.md"]
+  "files": ["index.js", "client.js", "cordis.patch.yml", "lib", "locale", "docs", "icon.svg", "LICENSE", "README.md", "screenshots.json", "assets"]
 }
